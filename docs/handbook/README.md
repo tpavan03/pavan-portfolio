@@ -3,7 +3,7 @@
 Source-checked guides for the current project. See [the maintenance campaign](../maintenance-campaign.md) for the schedule, scope and stop controls.
 
 <!-- maintenance:begin -->
-Published guides: **7 / 25**.
+Published guides: **8 / 25**.
 
 | Guide | Status |
 | --- | --- |
@@ -14,7 +14,7 @@ Published guides: **7 / 25**.
 | [Rebuild and verify the downloadable resume](rebuild-downloadable-resume.md) | Published 2026-11-30 |
 | [Maintain direct email and copy-address actions](email-contact-actions.md) | Published 2026-12-03 |
 | [Understand the contact API storage boundaries](contact-api-storage-boundaries.md) | Published 2026-12-06 |
-| Use the health endpoint for basic availability checks | Queued |
+| [Use the health endpoint for basic availability checks](health-endpoint-and-container-checks.md) | Published 2026-12-09 |
 | Understand the coastal day scene model | Queued |
 | Preserve reduced-motion reading behavior | Queued |
 | Check navigation and the keyboard command menu | Queued |
