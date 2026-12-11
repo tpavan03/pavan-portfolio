@@ -56,6 +56,13 @@
       "published_date": "2026-12-09",
       "published_at": "2026-12-09T01:18:29.910287+00:00",
       "source_commit": "43f7289f32067def604e175f2920e73628048f0d"
+    },
+    {
+      "id": "coastal-day-scene-model",
+      "slot": 29,
+      "published_date": "2026-12-12",
+      "published_at": "2026-12-11T19:29:20.792250+00:00",
+      "source_commit": "d2adb254163a2302c0fdd957d2274094a4ee2f50"
     }
   ]
 }
