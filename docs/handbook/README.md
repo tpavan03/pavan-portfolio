@@ -3,7 +3,7 @@
 Source-checked guides for the current project. See [the maintenance campaign](../maintenance-campaign.md) for the schedule, scope and stop controls.
 
 <!-- maintenance:begin -->
-Published guides: **10 / 25**.
+Published guides: **11 / 25**.
 
 | Guide | Status |
 | --- | --- |
@@ -17,7 +17,7 @@ Published guides: **10 / 25**.
 | [Use the health endpoint for basic availability checks](health-endpoint-and-container-checks.md) | Published 2026-12-09 |
 | [Understand the coastal day scene model](coastal-day-scene-model.md) | Published 2026-12-12 |
 | [Preserve reduced-motion reading behavior](reduced-motion-and-reading.md) | Published 2026-12-15 |
-| Check navigation and the keyboard command menu | Queued |
+| [Check navigation and the keyboard command menu](navigation-and-command-menu.md) | Published 2026-12-18 |
 | Maintain self-hosted fonts and their licenses | Queued |
 | Keep page metadata and public icons consistent | Queued |
 | Separate Vercel deployment from persistent Docker storage | Queued |

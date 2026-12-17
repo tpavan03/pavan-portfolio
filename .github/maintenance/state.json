@@ -70,6 +70,13 @@
       "published_date": "2026-12-15",
       "published_at": "2026-12-14T19:08:27.790639+00:00",
       "source_commit": "3aa52175e50e0155f7432c8d75969230242265a8"
+    },
+    {
+      "id": "navigation-and-command-menu",
+      "slot": 35,
+      "published_date": "2026-12-18",
+      "published_at": "2026-12-17T19:44:15.663748+00:00",
+      "source_commit": "d8223721cfbf66e8702af8ef5344b27aef72c4f6"
     }
   ]
 }
