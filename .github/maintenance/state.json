@@ -84,6 +84,13 @@
       "published_date": "2026-12-21",
       "published_at": "2026-12-20T19:19:11.271679+00:00",
       "source_commit": "13faaacdd9da2ffdd33be8fa09d2ed1720086bd1"
+    },
+    {
+      "id": "metadata-icons-and-page-titles",
+      "slot": 41,
+      "published_date": "2026-12-24",
+      "published_at": "2026-12-23T20:39:40.551225+00:00",
+      "source_commit": "c36215443c6103f64245e90010c4703c01beb5ac"
     }
   ]
 }

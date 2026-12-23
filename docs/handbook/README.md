@@ -3,7 +3,7 @@
 Source-checked guides for the current project. See [the maintenance campaign](../maintenance-campaign.md) for the schedule, scope and stop controls.
 
 <!-- maintenance:begin -->
-Published guides: **12 / 25**.
+Published guides: **13 / 25**.
 
 | Guide | Status |
 | --- | --- |
@@ -19,7 +19,7 @@ Published guides: **12 / 25**.
 | [Preserve reduced-motion reading behavior](reduced-motion-and-reading.md) | Published 2026-12-15 |
 | [Check navigation and the keyboard command menu](navigation-and-command-menu.md) | Published 2026-12-18 |
 | [Maintain self-hosted fonts and their licenses](self-hosted-fonts-and-licenses.md) | Published 2026-12-21 |
-| Keep page metadata and public icons consistent | Queued |
+| [Keep page metadata and public icons consistent](metadata-icons-and-page-titles.md) | Published 2026-12-24 |
 | Separate Vercel deployment from persistent Docker storage | Queued |
 | Run browser checks against the intended deployment | Queued |
 | Keep the shared navigation palette in step with page chapters | Queued |
