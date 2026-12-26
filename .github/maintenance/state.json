@@ -91,6 +91,13 @@
       "published_date": "2026-12-24",
       "published_at": "2026-12-23T20:39:40.551225+00:00",
       "source_commit": "c36215443c6103f64245e90010c4703c01beb5ac"
+    },
+    {
+      "id": "deployment-and-persistent-storage",
+      "slot": 44,
+      "published_date": "2026-12-27",
+      "published_at": "2026-12-26T19:24:49.192583+00:00",
+      "source_commit": "d1b8f2867556af3be6eb7024507aa00afd8791f6"
     }
   ]
 }
