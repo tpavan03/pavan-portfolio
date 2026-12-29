@@ -3,7 +3,7 @@
 Source-checked guides for the current project. See [the maintenance campaign](../maintenance-campaign.md) for the schedule, scope and stop controls.
 
 <!-- maintenance:begin -->
-Published guides: **14 / 25**.
+Published guides: **15 / 25**.
 
 | Guide | Status |
 | --- | --- |
@@ -21,7 +21,7 @@ Published guides: **14 / 25**.
 | [Maintain self-hosted fonts and their licenses](self-hosted-fonts-and-licenses.md) | Published 2026-12-21 |
 | [Keep page metadata and public icons consistent](metadata-icons-and-page-titles.md) | Published 2026-12-24 |
 | [Separate Vercel deployment from persistent Docker storage](deployment-and-persistent-storage.md) | Published 2026-12-27 |
-| Run browser checks against the intended deployment | Queued |
+| [Run browser checks against the intended deployment](browser-verification-checklist.md) | Published 2026-12-30 |
 | Keep the shared navigation palette in step with page chapters | Queued |
 | Maintain the expertise tabs and their related-work links | Queued |
 | Update career selector labels when experience entries change | Queued |

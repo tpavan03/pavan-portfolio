@@ -98,6 +98,13 @@
       "published_date": "2026-12-27",
       "published_at": "2026-12-26T19:24:49.192583+00:00",
       "source_commit": "d1b8f2867556af3be6eb7024507aa00afd8791f6"
+    },
+    {
+      "id": "browser-verification-checklist",
+      "slot": 47,
+      "published_date": "2026-12-30",
+      "published_at": "2026-12-29T21:49:34.869208+00:00",
+      "source_commit": "4614df491b0d12cb3435ead7157943ee0ea66724"
     }
   ]
 }
